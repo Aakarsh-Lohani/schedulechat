@@ -1,5 +1,8 @@
 # ScheduleChat
 
+<img width="1917" height="1027" alt="image" src="https://github.com/user-attachments/assets/9ad0f090-a28b-47fc-825e-a3b2c6d90005" />
+
+
 ScheduleChat is a personal planning, scheduling, and time-tracking application with an AI copilot. It combines task management, recurring schedules, goals, timers, workload planning, and conversational AI in one workspace.
 
 The AI copilot can inspect your schedule, analyze unfinished work, plan upcoming sprints, and propose changes to your tasks. All write operations pass through an explicit **propose → approve → execute** workflow so the AI cannot silently modify your data.
